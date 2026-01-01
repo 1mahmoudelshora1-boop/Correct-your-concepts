@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>حملة صحح مفاهيمك</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<nav class="main-nav">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">🏫 حملة صحح مفاهيمك</a>
+        <ul class="nav-links">
+            <li class="dropdown">
+                <b><a href="#" class ="mm">المقالات</a></b>
+                <ul class="dropdown-menu">
+                    <li><a href="topics/topic1.html" >الوحدة الوطنية</a></li>
+                    <li><a href="topics/topic2.html">احترام الآخر</a></li>
+                    <li><a href="topics/topic3.html">الصدق والأمانة</a></li>
+                    <li><a href="topics/topic4.html">التعاون والعمل الجماعي</a></li>
+                    <li><a href="topics/topic5.html">الثقافة والتراث</a></li>
+                    <li><a href="topics/topic6.html">الانضباط والنظام</a></li>
+                    <li><a href="topics/topic7.html">التفكير النقدي وحل المشكلات</a></li>
+                    <li><a href="topics/topic8.html">القضايا المعاصرة</a></li>
+                </ul>
+            </li>
+        </ul>
+        <div class="nav-toggle">&#9776;</div>
+    </div>
+</nav>
+    <header>
+        <h1>حملة صحح مفاهيمك</h1>
+        <p>مدرسة الشهيد محمد فؤاد الثانوية العسكرية بنين</p>
+    </header>
+
+    <main class="main-container">
+
+        <section class="topics-grid">
+            <!-- مثال على كارت موضوع -->
+            <div class="topic-card" onclick="openTopic('topics/topic1.html')">
+                <img src="images/1.jpg" alt="موضوع1">
+                <h3>الوحدة الوطنية والانتماء</h3>
+                <p>تعرف على أهمية الوحدة الوطنية وكيفية تعزيز الانتماء للمجتمع.</p>
+            </div>
+
+            <div class="topic-card" onclick="openTopic('topics/topic2.html')">
+                <img src="images/تنزيل.jpg" alt="موضوع2">
+                <h3>احترام الآخر والتسامح</h3>
+                <p>طرق تعزيز التسامح واحترام الآخرين داخل المدرسة والمجتمع.</p>
+            </div>
+            <div class="topic-card" onclick="openTopic('topics/topic3.html')">
+                <img src="images/5.jpg" alt="موضوع2">
+                <h3>الصدق والأمانة</h3>
+                <p>الصدق والأمانة أساس الثقة، ويقوي الروابط بين الطلاب والمعلمين</p>
+            </div><div class="topic-card" onclick="openTopic('topics/topic4.html')">
+                <img src="images/4.jpg" alt="موضوع2">
+                <h3>التعاون والعمل الجماعي</h3>
+                <p>التعاون والعمل الجماعي يحقق نجاح المشاريع ويوثق علاقات الزملاء</p>
+            </div><div class="topic-card" onclick="openTopic('topics/topic5.html')">
+                <img src="images/7.jpg" alt="موضوع2">
+                <h3>الثقافة والتراث</h3>
+                <p>الثقافة والتراث تعزز الهوية وتعرف الطلاب بتاريخ وحضارة وطنهم</p>
+            </div><div class="topic-card" onclick="openTopic('topics/topic6.html')">
+                <img src="images/6.jpg" alt="موضوع2">
+                <h3>الانضباط والنظام</h3>
+                <p>الانضباط والنظام يحافظ على ترتيب المدرسة ويزيد إنتاجية الطلاب</p>
+            </div><div class="topic-card" onclick="openTopic('topics/topic7.html')">
+                <img src="images/8.jpg" alt="موضوع2">
+                <h3>التفكير النقدي وحل المشكلات</h3>
+                <p>التفكير النقدي يساعد على حل المشكلات واتخاذ القرارات الصحيحة</p>
+            </div><div class="topic-card" onclick="openTopic('topics/topic8.html')">
+                <img src="images/2.jpg" alt="موضوع2">
+                <h3>القضايا المعاصرة</h3>
+                <p>القضايا المعاصرة تتطلب وعي الطلاب للمشكلات الاجتماعية والبيئية والسياسية</p>
+            </div>
+
+            <!-- كرر الكروت لكل موضوع -->
+        </section>
+
+    </main>
+<!-- ====== Footer ====== -->
+<footer class="site-footer">
+    <div class="footer-content">
+        <img src="images/11.png" alt="لوجو المدرسة" class="footer-logo">
+        <p class="footer-text">
+            مدرسة الشهيد محمد فؤاد الثانوية العسكرية بنين - حملة صحح مفاهيمك <br>إعداد الطالب محمود أحمد الشوري</p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
