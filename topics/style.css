@@ -1,0 +1,126 @@
+/* ======= إعدادات عامة ======= */
+body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  background-color: #f5f9ff;
+  color: #0b1c2d;
+}
+
+/* ======= الهيدر ======= */
+header {
+  background-color: #0b1c2d;
+  color: #ffffff;
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  color: #00aaff;
+  margin-bottom: 10px;
+  font-size: 36px;
+}
+
+header p {
+  font-size: 18px;
+  color: #cce6ff;
+}
+
+/* ======= المحتوى ======= */
+.content {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+}
+
+.content p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.content img {
+  width: 100%;
+  border-radius: 10px;
+  margin: 20px 0;
+  border: 2px solid #00aaff;
+  object-fit: cover;
+}
+
+/* ======= صندوق السؤال التفاعلي ======= */
+.question-box {
+  background-color: #e0f0ff;
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 40px;
+  border: 2px solid #00aaff;
+  text-align: center;
+}
+
+.question-box h3 {
+  color: #0b1c2d;
+  margin-bottom: 15px;
+}
+
+.question-box button {
+  background-color: #00aaff;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.question-box button:hover {
+  background-color: #0088cc;
+}
+
+#result {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+/* ======= Footer ======= */
+footer {
+  background-color: #0b1c2d;
+  color: #ffffff;
+  padding: 20px 0;
+  text-align: center;
+  border-top: 3px solid #00aaff;
+}
+
+.footer-logo {
+  width: 80px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.footer-text {
+  font-size: 16px;
+  color: #cce6ff;
+}
+
+/* ======= Scrollbar للصفحة ===== */
+body::-webkit-scrollbar {
+  width: 12px;
+}
+body::-webkit-scrollbar-track {
+  background: #f5f9ff;
+  border-radius: 10px;
+}
+body::-webkit-scrollbar-thumb {
+  background-color: #0b1c2d;
+  border-radius: 10px;
+  border: 3px solid #f5f9ff;
+}
+body::-webkit-scrollbar-thumb:hover {
+  background-color: #00aaff;
+}
+
+/* Firefox */
+body {
+  scrollbar-width: thin;
+  scrollbar-color: #0b1c2d #f5f9ff;
+}
